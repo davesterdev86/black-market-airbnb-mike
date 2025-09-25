@@ -1,0 +1,3554 @@
+[
+  {
+    "id": "1",
+    "section": 1,
+    "house-title": "Beachfront Condo with Ocean Views",
+    "title_1": "Stunning Beachfront Condo Steps from the Boardwalk",
+    "city": "Myrtle Beach",
+    "country": "United States",
+    "state": "SC",
+    "price": 285,
+    "rating": 4.87,
+    "house_rating": 4.87,
+    "filter": "Beach",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/miso/Hosting-599164094020275568/original/a0901ec9-99a2-495d-a157-5b8cf2fdcf66.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1400246981619029214/original/2f50c2ee-ed36-4f06-9b7d-1a05995bd4a1.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1119056297521143717/original/4e2ebfd8-09d5-46ea-a921-734a3e1e6ba7.jpeg?im_w=720"
+    ],
+    "description": "Popular beach destination perfect for families. Enjoy stunning ocean views and easy boardwalk access.",
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Beach access", "Self check-in"],
+    "location": {
+      "lat": 33.6891,
+      "lng": -78.8867,
+      "address": "Ocean Boulevard, Myrtle Beach, SC"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Sarah Johnson",
+      "image": "https://randomuser.me/api/portraits/women/32.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-03-15",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "2",
+    "section": 1,
+    "house-title": "Family-Friendly Beach House with Pool",
+    "title_1": "Spacious Beach House Perfect for Families",
+    "city": "Virginia Beach",
+    "country": "United States",
+    "state": "VA",
+    "price": 320,
+    "rating": 4.91,
+    "house_rating": 4.91,
+    "filter": "Beach",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-595020956222549919/original/07b4f3eb-f4d1-4ffd-b72f-e319dccf66cf.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-595018744120377968/original/5c72d382-6bff-43c8-bdcf-c9e0333e4938.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-786133159577841633/original/55feaa09-6d07-4881-b065-ebb8ec8378a8.jpeg?im_w=720"
+    ],
+    "description": "Family friendly beach house with private pool, game room, and easy beach access. Perfect for multi-generational trips.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 3,
+    "max_guests": 10,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Beach access", "BBQ grill", "Self check-in"],
+    "location": {
+      "lat": 36.8529,
+      "lng": -75.9780,
+      "address": "Atlantic Avenue, Virginia Beach, VA"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 21,
+      "checkInTime": "3:00 PM", 
+      "checkOutTime": "10:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Michael Davis",
+      "image": "https://randomuser.me/api/portraits/men/45.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-08-12",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "3",
+    "section": 1,
+    "house-title": "Cozy Weekend Getaway by the Bay",
+    "title_1": "Perfect Weekend Retreat in Ocean City",
+    "city": "Ocean City",
+    "country": "United States",
+    "state": "MD",
+    "price": 195,
+    "rating": 4.85,
+    "house_rating": 4.85,
+    "filter": "Beach",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-48198098/original/9fc9701a-91bb-4a5b-9714-e0cb4b26ae29.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1121660940136154511/original/57ad8cd2-77fe-4c10-94fd-b43f9f2692da.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1198880465330332150/original/f8b381d9-1c0b-4542-8859-3b079ab7c4b3.jpeg?im_w=720"
+    ],
+    "description": "Great for a weekend getaway! Charming bay-side condo with boardwalk views and easy access to restaurants.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1.5,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Free parking", "Beach access", "Self check-in"],
+    "location": {
+      "lat": 38.3365,
+      "lng": -75.0849,
+      "address": "Boardwalk, Ocean City, MD"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM", 
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Jennifer Wilson",
+      "image": "https://randomuser.me/api/portraits/women/28.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-05-20",
+      "responseRate": 94,
+      "responseTime": "within a few hours",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "4",
+    "section": 1,
+    "house-title": "Luxury Villa Near Disney World",
+    "title_1": "Magic Awaits - Villa Steps from Walt Disney World",
+    "city": "Orlando",
+    "country": "United States",
+    "state": "FL",
+    "price": 425,
+    "rating": 4.94,
+    "house_rating": 4.94,
+    "filter": "Theme Parks",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQyNDk3NTA5MjQwNTk1ODUzNQ==/original/a114a1a0-1fc6-4d28-afed-9c2af7d0804b.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1475787342280042665/original/5625e365-590e-4e30-9937-e9c8e91f7b5d.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI5NzgwNzc5NDY0NTMwNTc5Nw%3D%3D/original/7bd99c07-9cc0-43f8-a7da-2d8e65f65d77.jpeg?im_w=720"
+    ],
+    "description": "For sights like Walt Disney World Resort! Luxurious themed villa with private pool and game room.",
+    "bedrooms": 6,
+    "beds": 8,
+    "bathrooms": 4.5,
+    "max_guests": 14,
+    "amenities": ["Pool", "Hot tub", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Game room", "Self check-in"],
+    "location": {
+      "lat": 28.5383,
+      "lng": -81.3792,
+      "address": "Champions Gate, Orlando, FL"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 6,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Maria Gonzalez",
+      "image": "https://randomuser.me/api/portraits/women/35.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-01-15",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "5",
+    "section": 1,
+    "house-title": "Outer Banks Beach House with Sound Views",
+    "title_1": "Family Paradise on the Outer Banks",
+    "city": "Outer Banks",
+    "country": "United States",
+    "state": "NC",
+    "price": 385,
+    "rating": 4.89,
+    "house_rating": 4.89,
+    "filter": "Beach",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1015298186763269779/original/254a313e-cb14-4208-ae98-6abb623f7869.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI4Nzg4ODUxODQ3NTUxMjgwNg%3D%3D/original/35c3aadb-9e2e-4f41-b716-87aff1816c80.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQwNDMyMjk4NjI3NDQ5OTAxNw==/original/316489d5-d5ce-46ee-acd9-979570f62de9.jpeg?im_w=720"
+    ],
+    "description": "Family friendly beach house with private dock, sound views, and easy beach access. Perfect for large families.",
+    "bedrooms": 5,
+    "beds": 6,
+    "bathrooms": 3.5,
+    "max_guests": 12,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Free parking", "Beach access", "Private dock", "BBQ grill", "Self check-in"],
+    "location": {
+      "lat": 35.5582,
+      "lng": -75.4665,
+      "address": "Beach Road, Outer Banks, NC"
+    },
+    "availability": {
+      "minimumStay": 7,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Robert Johnson",
+      "image": "https://randomuser.me/api/portraits/men/52.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2017-06-18",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "6",
+    "section": 1,
+    "house-title": "Historic Richmond Townhouse",
+    "title_1": "Charming Townhouse in Historic Richmond",
+    "city": "Richmond",
+    "country": "United States", 
+    "state": "VA",
+    "price": 175,
+    "rating": 4.82,
+    "house_rating": 4.82,
+    "filter": "Historic",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1468371423752279916/original/2ab86516-a85a-4757-a564-25c4feef0f0d.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1126118697122417274/original/25edd06b-eb91-4ef8-b242-1ffc4d707fd8.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1389986482975741705/original/12669976-5a84-4a62-8b15-bf9d65e0b4a1.jpeg?im_w=720"
+    ],
+    "description": "Great for a weekend getaway! Historic townhouse with modern amenities in the heart of Richmond's arts district.",
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2.5,
+    "max_guests": 6,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Free parking", "Workspace", "Self check-in"],
+    "location": {
+      "lat": 37.5407,
+      "lng": -77.4360,
+      "address": "Monument Avenue, Richmond, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 2,
+      "infants": 1,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Elizabeth Lee",
+      "image": "https://randomuser.me/api/portraits/women/42.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-09-12",
+      "responseRate": 93,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "7",
+    "section": 1,
+    "house-title": "Manhattan Family-Friendly Apartment",
+    "title_1": "Perfect NYC Apartment for Families",
+    "city": "New York",
+    "country": "United States",
+    "state": "NY",
+    "price": 445,
+    "rating": 4.88,
+    "house_rating": 4.88,
+    "filter": "City",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1064859615471017132/original/e88f603a-9ad5-48b3-8dcf-fc621b4dde59.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1305094445506176270/original/dd5d9ffd-58cb-4e9f-8359-829961824c38.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-48111735/original/b44d385c-accf-42af-8b16-27e585511901.jpeg?im_w=720"
+    ],
+    "description": "Family friendly apartment in Manhattan with easy subway access. Perfect location for exploring NYC with kids.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Elevator", "Workspace", "Self check-in"],
+    "location": {
+      "lat": 40.7128,
+      "lng": -74.0060,
+      "address": "Upper West Side, New York, NY"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 4,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "David Thompson",
+      "image": "https://randomuser.me/api/portraits/men/38.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-03-22",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English", "French"]
+    }
+  },
+  {
+    "id": "8",
+    "section": 2,
+    "house-title": "Mountain Cabin in Shenandoah Valley",
+    "title_1": "Peaceful Nature Retreat in Shenandoah",
+    "city": "Shenandoah",
+    "country": "United States",
+    "state": "VA",
+    "price": 245,
+    "rating": 4.93,
+    "house_rating": 4.93,
+    "filter": "Nature",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/27AE60/FFFFFF?text=M",
+      "https://via.placeholder.com/400x300/58D68D/FFFFFF?text=M",
+      "https://via.placeholder.com/400x300/82E0AA/FFFFFF?text=M"
+    ],
+    "description": "For nature-lovers! Secluded mountain cabin with hiking trails, fire pit, and stunning valley views.",
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Wifi", "Kitchen", "Fireplace", "Hot tub", "Fire pit", "Mountain view", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 38.7849,
+      "lng": -78.1883,
+      "address": "Skyline Drive, Shenandoah, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 2,
+      "infants": 1,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Catherine Anderson",
+      "image": "https://randomuser.me/api/portraits/women/29.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2022-04-15",
+      "responseRate": 95,
+      "responseTime": "within a few hours",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "9",
+    "section": 2,
+    "house-title": "Art Deco Luxury in Miami Beach", 
+    "title_1": "Iconic Art Deco Suite on Ocean Drive",
+    "city": "Miami Beach",
+    "country": "United States",
+    "state": "FL",
+    "price": 365,
+    "rating": 4.86,
+    "house_rating": 4.86,
+    "filter": "Beach",
+    "propertyType": "Hotel",
+    "roomType": "Hotel room",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/3498DB/FFFFFF?text=A",
+      "https://via.placeholder.com/400x300/5DADE2/FFFFFF?text=A",
+      "https://via.placeholder.com/400x300/85C1E9/FFFFFF?text=A"
+    ],
+    "description": "Popular beach destination with iconic Art Deco architecture. Steps from South Beach and world-class dining.",
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "max_guests": 2,
+    "amenities": ["Wifi", "Air conditioning", "Pool", "Beach access", "Concierge", "Room service", "Valet parking"],
+    "location": {
+      "lat": 25.7907,
+      "lng": -80.1300,
+      "address": "Ocean Drive, Miami Beach, FL"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "12:00 PM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 2,
+      "children": 0,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Hotel Carlisle",
+      "image": "https://randomuser.me/api/portraits/men/55.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-01-10",
+      "responseRate": 91,
+      "responseTime": "within a few hours",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "10",
+    "section": 2,
+    "house-title": "Vibrant Family Condo in Miami",
+    "title_1": "Modern Miami Condo Perfect for Families", 
+    "city": "Miami",
+    "country": "United States",
+    "state": "FL",
+    "price": 275,
+    "rating": 4.84,
+    "house_rating": 4.84,
+    "filter": "City",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/E91E63/FFFFFF?text=V",
+      "https://via.placeholder.com/400x300/F06292/FFFFFF?text=V",
+      "https://via.placeholder.com/400x300/F48FB1/FFFFFF?text=V"
+    ],
+    "description": "Family friendly condo in vibrant Miami with pool, gym, and easy access to beaches and attractions.",
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Gym", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "address": "Brickell Avenue, Miami, FL"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 3,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Carlos Rodriguez",
+      "image": "https://randomuser.me/api/portraits/men/41.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-07-14",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "11",
+    "section": 2,
+    "house-title": "Historic Fortress Views in San Juan",
+    "title_1": "Colonial Charm Near Castillo San Felipe",
+    "city": "San Juan",
+    "country": "United States",
+    "state": "PR",
+    "price": 195,
+    "rating": 4.79,
+    "house_rating": 4.79,
+    "filter": "Historic",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/9B59B6/FFFFFF?text=H",
+      "https://via.placeholder.com/400x300/AF7AC5/FFFFFF?text=H",
+      "https://via.placeholder.com/400x300/C39BD3/FFFFFF?text=H"
+    ],
+    "description": "For sights like Castillo San Felipe del Morro! Colonial apartment in Old San Juan with historic charm.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1.5,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Historic views", "Self check-in"],
+    "location": {
+      "lat": 18.4655,
+      "lng": -66.1057,
+      "address": "Old San Juan, San Juan, PR"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 10,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Isabella Martinez",
+      "image": "https://randomuser.me/api/portraits/women/47.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-11-20",
+      "responseRate": 92,
+      "responseTime": "within a day",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "12",
+    "section": 2,
+    "house-title": "Mountain Resort at Massanutten",
+    "title_1": "Perfect Weekend Escape at Massanutten Resort",
+    "city": "Massanutten",
+    "country": "United States",
+    "state": "VA",
+    "price": 225,
+    "rating": 4.88,
+    "house_rating": 4.88,
+    "filter": "Resort",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/16A085/FFFFFF?text=M",
+      "https://via.placeholder.com/400x300/48C9B0/FFFFFF?text=M",
+      "https://via.placeholder.com/400x300/76D7C4/FFFFFF?text=M"
+    ],
+    "description": "Great for a weekend getaway! Resort condo with ski access, water park, and mountain activities.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2.5,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Hot tub", "Ski access", "Water park", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 38.4101,
+      "lng": -78.7203,
+      "address": "Resort Drive, Massanutten, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 4,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Thomas Mitchell",
+      "image": "https://randomuser.me/api/portraits/men/48.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-12-03",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "13",
+    "section": 2,
+    "house-title": "Family Disney Vacation Home",
+    "title_1": "Magical Family Home Near Disney Parks",
+    "city": "Kissimmee", 
+    "country": "United States",
+    "state": "FL",
+    "price": 385,
+    "rating": 4.92,
+    "house_rating": 4.92,
+    "filter": "Theme Parks",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/F4D03F/FFFFFF?text=F",
+      "https://via.placeholder.com/400x300/F7DC6F/FFFFFF?text=F",
+      "https://via.placeholder.com/400x300/F9E79F/FFFFFF?text=F"
+    ],
+    "description": "Family friendly vacation home with themed rooms, private pool, and shuttle service to Disney parks.",
+    "bedrooms": 5,
+    "beds": 7,
+    "bathrooms": 4,
+    "max_guests": 12,
+    "amenities": ["Pool", "Hot tub", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Game room", "Disney shuttle", "Self check-in"],
+    "location": {
+      "lat": 28.2917,
+      "lng": -81.4076,
+      "address": "US Highway 192, Kissimmee, FL"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 6,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Patricia Brown",
+      "image": "https://randomuser.me/api/portraits/women/51.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2017-05-11",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "Portuguese"]
+    }
+  },
+  {
+    "id": "14",
+    "section": 2,
+    "house-title": "Beachfront Paradise in Fort Lauderdale",
+    "title_1": "Family Beach House with Private Pool",
+    "city": "Fort Lauderdale",
+    "country": "United States",
+    "state": "FL",
+    "price": 445,
+    "rating": 4.90,
+    "house_rating": 4.90,
+    "filter": "Beach",
+    "propertyType": "House", 
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/DC7633/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/E59866/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/EDBB99/FFFFFF?text=B"
+    ],
+    "description": "Family friendly beachfront house with private pool, boat dock, and easy access to Las Olas Boulevard.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 3.5,
+    "max_guests": 10,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Beach access", "Boat dock", "BBQ grill", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 26.1224,
+      "lng": -80.1373,
+      "address": "Las Olas Boulevard, Fort Lauderdale, FL"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Alexander Petrov",
+      "image": "https://randomuser.me/api/portraits/men/43.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-07-19",
+      "responseRate": 98,
+      "responseTime": "within a few hours",
+      "languages": ["English", "Russian"]
+    }
+  },
+  {
+    "id": "15",
+    "section": 3,
+    "house-title": "Smoky Mountain Cabin in Gatlinburg",
+    "title_1": "Cozy Cabin for Nature Lovers in Gatlinburg",
+    "city": "Gatlinburg",
+    "country": "United States",
+    "state": "TN",
+    "price": 285,
+    "rating": 4.87,
+    "house_rating": 4.87,
+    "filter": "Nature",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/BA4A00/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/D68910/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/F39C12/FFFFFF?text=S"
+    ],
+    "description": "For nature-lovers! Mountain cabin with hot tub, fireplace, and stunning Smoky Mountain views.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2.5,
+    "max_guests": 8,
+    "amenities": ["Hot tub", "Fireplace", "Wifi", "Kitchen", "Mountain view", "Free parking", "BBQ grill", "Self check-in"],
+    "location": {
+      "lat": 35.7143,
+      "lng": -83.5102,
+      "address": "Dollywood Lane, Gatlinburg, TN"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 3,
+      "infants": 1,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Jennifer Lee",
+      "image": "https://randomuser.me/api/portraits/women/33.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-03-07",
+      "responseRate": 94,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "16",
+    "section": 3,
+    "house-title": "Family Beach House in North Myrtle",
+    "title_1": "Perfect Family Getaway on North Myrtle Beach",
+    "city": "North Myrtle Beach",
+    "country": "United States",
+    "state": "SC",
+    "price": 325,
+    "rating": 4.85,
+    "house_rating": 4.85,
+    "filter": "Beach", 
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1400246981619029214/original/2f50c2ee-ed36-4f06-9b7d-1a05995bd4a1.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQwNDMyMjk4NjI3NDQ5OTAxNw==/original/316489d5-d5ce-46ee-acd9-979570f62de9.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1015298186763269779/original/254a313e-cb14-4208-ae98-6abb623f7869.jpeg?im_w=720"
+    ],
+    "description": "Family friendly beach house with private pool, game room, and direct beach access perfect for kids.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 3,
+    "max_guests": 10,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Beach access", "Game room", "BBQ grill", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 33.8160,
+      "lng": -78.6800,
+      "address": "Ocean Drive, North Myrtle Beach, SC"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM", 
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Sarah Wilson",
+      "image": "https://randomuser.me/api/portraits/women/39.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-04-12",
+      "responseRate": 93,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "17",
+    "section": 3,
+    "house-title": "Caverns Country Inn Near Luray",
+    "title_1": "Charming Country Inn Near Luray Caverns",
+    "city": "Luray",
+    "country": "United States", 
+    "state": "VA",
+    "price": 165,
+    "rating": 4.81,
+    "house_rating": 4.81,
+    "filter": "Nature",
+    "propertyType": "Bed and breakfast",
+    "roomType": "Private room",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/7D3C98/FFFFFF?text=C",
+      "https://via.placeholder.com/400x300/A569BD/FFFFFF?text=C",
+      "https://via.placeholder.com/400x300/D2B4DE/FFFFFF?text=C"
+    ],
+    "description": "Near you! Cozy country inn with mountain views, near Luray Caverns and Shenandoah National Park.",
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "max_guests": 2,
+    "amenities": ["Wifi", "Breakfast", "Mountain view", "Free parking", "Garden", "Self check-in"],
+    "location": {
+      "lat": 38.6651,
+      "lng": -78.4597,
+      "address": "US Route 211, Luray, VA"
+    },
+    "availability": {
+      "minimumStay": 1,
+      "maximumStay": 7,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 2,
+      "children": 1,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Mary Johnson",
+      "image": "https://randomuser.me/api/portraits/women/49.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2016-08-25",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "18",
+    "section": 3,
+    "house-title": "Historic Philadelphia Loft",
+    "title_1": "Modern Loft Near Reading Terminal Market",
+    "city": "Philadelphia",
+    "country": "United States",
+    "state": "PA", 
+    "price": 255,
+    "rating": 4.86,
+    "house_rating": 4.86,
+    "filter": "Historic",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/229954/FFFFFF?text=H",
+      "https://via.placeholder.com/400x300/27AE60/FFFFFF?text=H",
+      "https://via.placeholder.com/400x300/58D68D/FFFFFF?text=H"
+    ],
+    "description": "For sights like Reading Terminal Market! Historic loft in Center City with easy access to Liberty Bell and Independence Hall.",
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Workspace", "Historic location", "Self check-in"],
+    "location": {
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "address": "Market Street, Philadelphia, PA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 2,
+      "infants": 1,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "James Foster",
+      "image": "https://randomuser.me/api/portraits/men/44.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-02-14",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Italian"]
+    }
+  },
+  {
+    "id": "19",
+    "section": 3,
+    "house-title": "Oceanfront Condo in Myrtle Beach",
+    "title_1": "Luxury Oceanfront Condo with Pool Access",
+    "city": "Myrtle Beach",
+    "country": "United States",
+    "state": "SC",
+    "price": 395,
+    "rating": 4.91,
+    "house_rating": 4.91,
+    "filter": "Beach",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://a0.muscache.com/im/pictures/9b73c007-ae59-47b0-8444-7f3ad7207f81.jpg?im_w=720",
+      "https://a0.muscache.com/im/pictures/633bc9aa-69c6-40fa-8e73-f7b7690b734f.jpg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ2NjY4NTg2MTQ5Nzg3NTcyNA==/original/1ff04afe-e3bc-439d-a0c1-d72188b77618.jpeg?im_w=720"
+    ],
+    "description": "Popular beach destination with direct ocean views, resort-style amenities, and prime boardwalk location.",
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Beach access", "Gym", "Hot tub", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 33.6891,
+      "lng": -78.8867,
+      "address": "North Ocean Boulevard, Myrtle Beach, SC"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 21,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Amanda Richards",
+      "image": "https://randomuser.me/api/portraits/women/25.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2020-01-18",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "20",
+    "section": 3,
+    "house-title": "Oceanview Resort in Virginia Beach",
+    "title_1": "Spacious Resort Condo with Ocean Views",
+    "city": "Virginia Beach",
+    "country": "United States",
+    "state": "VA",
+    "price": 275,
+    "rating": 4.89,
+    "house_rating": 4.89,
+    "filter": "Beach",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/2980B9/FFFFFF?text=O",
+      "https://via.placeholder.com/400x300/3498DB/FFFFFF?text=O",
+      "https://via.placeholder.com/400x300/5DADE2/FFFFFF?text=O"
+    ],
+    "description": "Family friendly resort condo with oceanview balcony, indoor pool, and easy boardwalk access.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Beach access", "Gym", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 36.8529,
+      "lng": -75.9780,
+      "address": "Pacific Avenue, Virginia Beach, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 3,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Kevin Walsh",
+      "image": "https://randomuser.me/api/portraits/men/34.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-07-11",
+      "responseRate": 94,
+      "responseTime": "within a few hours",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "21",
+    "section": 3,
+    "house-title": "Bay View Townhouse in Ocean City",
+    "title_1": "Modern Townhouse with Bay Views",
+    "city": "Ocean City",
+    "country": "United States",
+    "state": "MD",
+    "price": 235,
+    "rating": 4.83,
+    "house_rating": 4.83,
+    "filter": "Beach",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/D35400/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/E67E22/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/F39C12/FFFFFF?text=B"
+    ],
+    "description": "Great for a weekend getaway! Three-story townhouse with bay views, private deck, and boat slip.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 3,
+    "max_guests": 10,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Beach access", "Boat slip", "BBQ grill", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 38.3365,
+      "lng": -75.0849,
+      "address": "Bay Side Drive, Ocean City, MD"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 10,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Lisa Chen",
+      "image": "https://randomuser.me/api/portraits/women/41.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-05-03",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "22",
+    "section": 4,
+    "house-title": "Disney Resort Villa in Orlando",
+    "title_1": "Luxury Resort Villa with Disney Shuttle",
+    "city": "Orlando",
+    "country": "United States",
+    "state": "FL",
+    "price": 485,
+    "rating": 4.95,
+    "house_rating": 4.95,
+    "filter": "Theme Parks",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/8E44AD/FFFFFF?text=D",
+      "https://via.placeholder.com/400x300/9B59B6/FFFFFF?text=D",
+      "https://via.placeholder.com/400x300/AF7AC5/FFFFFF?text=D"
+    ],
+    "description": "For sights like Walt Disney World Resort! Luxury resort villa with private pool, concierge, and complimentary Disney shuttle.",
+    "bedrooms": 5,
+    "beds": 7,
+    "bathrooms": 4,
+    "max_guests": 12,
+    "amenities": ["Pool", "Hot tub", "Wifi", "Kitchen", "Air conditioning", "Disney shuttle", "Concierge", "Game room", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 28.5383,
+      "lng": -81.3792,
+      "address": "Vista Cay Resort, Orlando, FL"
+    },
+    "availability": {
+      "minimumStay": 5,
+      "maximumStay": 21,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 6,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Roberto Silva",
+      "image": "https://randomuser.me/api/portraits/men/47.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-11-22",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish", "Portuguese"]
+    }
+  },
+  {
+    "id": "23",
+    "section": 4,
+    "house-title": "Waterfront Cottage on Outer Banks",
+    "title_1": "Cozy Waterfront Cottage with Private Beach",
+    "city": "Outer Banks",
+    "country": "United States",
+    "state": "NC",
+    "price": 295,
+    "rating": 4.87,
+    "house_rating": 4.87,
+    "filter": "Beach",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/17A2B8/FFFFFF?text=W",
+      "https://via.placeholder.com/400x300/1ABC9C/FFFFFF?text=W",
+      "https://via.placeholder.com/400x300/48C9B0/FFFFFF?text=W"
+    ],
+    "description": "Family friendly waterfront cottage with private beach access, kayak rentals, and stunning sunset views.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Beach access", "Kayak rental", "Fire pit", "BBQ grill", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 35.5582,
+      "lng": -75.4665,
+      "address": "Sound Side Drive, Outer Banks, NC"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 4,
+      "infants": 1,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Nancy Parker",
+      "image": "https://randomuser.me/api/portraits/women/53.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-08-17",
+      "responseRate": 95,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "24",
+    "section": 4,
+    "house-title": "Downtown Loft in Richmond",
+    "title_1": "Industrial Loft in Arts District",
+    "city": "Richmond",
+    "country": "United States",
+    "state": "VA",
+    "price": 195,
+    "rating": 4.80,
+    "house_rating": 4.80,
+    "filter": "City",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/6C3483/FFFFFF?text=D",
+      "https://via.placeholder.com/400x300/8E44AD/FFFFFF?text=D",
+      "https://via.placeholder.com/400x300/A569BD/FFFFFF?text=D"
+    ],
+    "description": "Great for a weekend getaway! Industrial loft with exposed brick, rooftop access, and walkable to museums.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Rooftop access", "Workspace", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 37.5407,
+      "lng": -77.4360,
+      "address": "West Broad Street, Richmond, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "12:00 PM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Marcus Williams",
+      "image": "https://randomuser.me/api/portraits/men/36.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-03-09",
+      "responseRate": 91,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "25",
+    "section": 4,
+    "house-title": "Brooklyn Heights Apartment",
+    "title_1": "Charming Apartment with Manhattan Views",
+    "city": "New York",
+    "country": "United States",
+    "state": "NY",
+    "price": 385,
+    "rating": 4.85,
+    "house_rating": 4.85,
+    "filter": "City",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/1F618D/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/E91E63/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/F06292/FFFFFF?text=B"
+    ],
+    "description": "Family friendly apartment in Brooklyn Heights with stunning Manhattan skyline views and subway access.",
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 1.5,
+    "max_guests": 6,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "City view", "Workspace", "Self check-in"],
+    "location": {
+      "lat": 40.7128,
+      "lng": -74.0060,
+      "address": "Brooklyn Heights, New York, NY"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 30,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 3,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Rachel Cohen",
+      "image": "https://randomuser.me/api/portraits/women/31.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-09-15",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "Hebrew"]
+    }
+  },
+  {
+    "id": "26",
+    "section": 4,
+    "house-title": "Mountain Lodge in Shenandoah",
+    "title_1": "Rustic Lodge with Valley Views",
+    "city": "Shenandoah",
+    "country": "United States",
+    "state": "VA",
+    "price": 315,
+    "rating": 4.92,
+    "house_rating": 4.92,
+    "filter": "Nature",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/A93226/FFFFFF?text=M",
+      "https://via.placeholder.com/400x300/CB4335/FFFFFF?text=M",
+      "https://via.placeholder.com/400x300/E74C3C/FFFFFF?text=M"
+    ],
+    "description": "For nature-lovers! Rustic mountain lodge with panoramic valley views, hiking trails, and star gazing deck.",
+    "bedrooms": 4,
+    "beds": 6,
+    "bathrooms": 3,
+    "max_guests": 10,
+    "amenities": ["Wifi", "Kitchen", "Fireplace", "Hot tub", "Mountain view", "Hiking trails", "Fire pit", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 38.7849,
+      "lng": -78.1883,
+      "address": "Blue Ridge Parkway, Shenandoah, VA"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 21,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Brian Taylor",
+      "image": "https://randomuser.me/api/portraits/men/42.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2017-04-28",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "27",
+    "section": 4,
+    "house-title": "South Beach Hotel Suite",
+    "title_1": "Luxury Suite Steps from South Beach",
+    "city": "Miami Beach",
+    "country": "United States",
+    "state": "FL",
+    "price": 425,
+    "rating": 4.88,
+    "house_rating": 4.88,
+    "filter": "Beach",
+    "propertyType": "Hotel",
+    "roomType": "Hotel room",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/138D75/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/16A085/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/48C9B0/FFFFFF?text=S"
+    ],
+    "description": "Popular beach destination! Luxury hotel suite with ocean balcony, spa access, and Lincoln Road shopping.",
+    "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": 1,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Air conditioning", "Pool", "Beach access", "Spa", "Concierge", "Room service", "Valet parking"],
+    "location": {
+      "lat": 25.7907,
+      "lng": -80.1300,
+      "address": "Collins Avenue, Miami Beach, FL"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "12:00 PM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "The Fontaine Hotel",
+      "image": "https://randomuser.me/api/portraits/men/50.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-12-05",
+      "responseRate": 90,
+      "responseTime": "within a few hours",
+      "languages": ["English", "Spanish", "French"]
+    }
+  },
+  {
+    "id": "28",
+    "section": 4,
+    "house-title": "Brickell Tower in Miami",
+    "title_1": "High-Rise Condo with Bay Views",
+    "city": "Miami",
+    "country": "United States",
+    "state": "FL",
+    "price": 355,
+    "rating": 4.83,
+    "house_rating": 4.83,
+    "filter": "City",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/B7950B/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/D4AC0D/FFFFFF?text=B",
+      "https://via.placeholder.com/400x300/F1C40F/FFFFFF?text=B"
+    ],
+    "description": "Family friendly high-rise condo with panoramic bay views, rooftop pool, and downtown Miami access.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2.5,
+    "max_guests": 8,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Gym", "Bay view", "Valet parking", "Self check-in"],
+    "location": {
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "address": "Brickell Key Drive, Miami, FL"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 30,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 4,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Sofia Hernandez",
+      "image": "https://randomuser.me/api/portraits/women/37.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2021-02-14",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "29",
+    "section": 5,
+    "house-title": "Old San Juan Colonial House",
+    "title_1": "Historic Colonial House with Fortress Views",
+    "city": "San Juan",
+    "country": "United States",
+    "state": "PR",
+    "price": 265,
+    "rating": 4.86,
+    "house_rating": 4.86,
+    "filter": "Historic",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/CD6155/FFFFFF?text=O",
+      "https://via.placeholder.com/400x300/E74C3C/FFFFFF?text=O",
+      "https://via.placeholder.com/400x300/F1948A/FFFFFF?text=O"
+    ],
+    "description": "For sights like Castillo San Felipe del Morro! Authentic colonial house with private courtyard and fortress views.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Historic courtyard", "Fortress views", "Self check-in"],
+    "location": {
+      "lat": 18.4655,
+      "lng": -66.1057,
+      "address": "Fortaleza Street, San Juan, PR"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 3,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Carmen Delgado",
+      "image": "https://randomuser.me/api/portraits/women/44.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-06-30",
+      "responseRate": 93,
+      "responseTime": "within a day",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "30",
+    "section": 5,
+    "house-title": "Ski Lodge at Massanutten Resort",
+    "title_1": "Mountain Ski Lodge with Resort Amenities",
+    "city": "Massanutten",
+    "country": "United States",
+    "state": "VA",
+    "price": 285,
+    "rating": 4.90,
+    "house_rating": 4.90,
+    "filter": "Resort",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/5499C7/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/3498DB/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/85C1E9/FFFFFF?text=S"
+    ],
+    "description": "Great for a weekend getaway! Ski-in/ski-out lodge with hot tub, fireplace, and all resort amenities included.",
+    "bedrooms": 4,
+    "beds": 6,
+    "bathrooms": 3,
+    "max_guests": 12,
+    "amenities": ["Hot tub", "Fireplace", "Wifi", "Kitchen", "Ski access", "Water park", "Golf access", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 38.4101,
+      "lng": -78.7203,
+      "address": "Mountain View Circle, Massanutten, VA"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 4,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Daniel Murphy",
+      "image": "https://randomuser.me/api/portraits/men/39.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-10-11",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "31",
+    "section": 5,
+    "house-title": "Disney World Themed Villa",
+    "title_1": "Princess-Themed Villa Near Magic Kingdom",
+    "city": "Kissimmee",
+    "country": "United States",
+    "state": "FL",
+    "price": 465,
+    "rating": 4.94,
+    "house_rating": 4.94,
+    "filter": "Theme Parks",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/F4D03F/FFFFFF?text=D",
+      "https://via.placeholder.com/400x300/F7DC6F/FFFFFF?text=D",
+      "https://via.placeholder.com/400x300/F9E79F/FFFFFF?text=D"
+    ],
+    "description": "Family friendly Disney-themed villa with princess rooms, private pool, and complimentary park tickets!",
+    "bedrooms": 6,
+    "beds": 9,
+    "bathrooms": 5,
+    "max_guests": 16,
+    "amenities": ["Pool", "Hot tub", "Wifi", "Kitchen", "Air conditioning", "Themed rooms", "Game room", "Disney shuttle", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 28.2917,
+      "lng": -81.4076,
+      "address": "World Drive, Kissimmee, FL"
+    },
+    "availability": {
+      "minimumStay": 5,
+      "maximumStay": 21,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 8,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Michelle Roberts",
+      "image": "https://randomuser.me/api/portraits/women/48.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2017-01-20",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "32",
+    "section": 5,
+    "house-title": "Las Olas Waterfront House",
+    "title_1": "Waterfront House on Las Olas Canal",
+    "city": "Fort Lauderdale",
+    "country": "United States",
+    "state": "FL",
+    "price": 525,
+    "rating": 4.92,
+    "house_rating": 4.92,
+    "filter": "Beach",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/DC7633/FFFFFF?text=L",
+      "https://via.placeholder.com/400x300/E59866/FFFFFF?text=L",
+      "https://via.placeholder.com/400x300/EDBB99/FFFFFF?text=L"
+    ],
+    "description": "Family friendly waterfront estate with private yacht dock, heated pool, and Las Olas Boulevard access.",
+    "bedrooms": 5,
+    "beds": 7,
+    "bathrooms": 4.5,
+    "max_guests": 14,
+    "amenities": ["Pool", "Hot tub", "Wifi", "Kitchen", "Air conditioning", "Yacht dock", "Beach access", "BBQ grill", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 26.1224,
+      "lng": -80.1373,
+      "address": "Las Olas Isles, Fort Lauderdale, FL"
+    },
+    "availability": {
+      "minimumStay": 7,
+      "maximumStay": 30,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 6,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Anthony Martinez",
+      "image": "https://randomuser.me/api/portraits/men/46.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2016-09-08",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "33",
+    "section": 5,
+    "house-title": "Smoky Mountain Retreat",
+    "title_1": "Luxury Mountain Retreat with Spa",
+    "city": "Gatlinburg",
+    "country": "United States",
+    "state": "TN",
+    "price": 385,
+    "rating": 4.89,
+    "house_rating": 4.89,
+    "filter": "Nature",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/1B4F72/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/2E86AB/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/A3E4D7/FFFFFF?text=S"
+    ],
+    "description": "For nature-lovers! Luxury mountain retreat with private spa, infinity hot tub, and breathtaking Smokies views.",
+    "bedrooms": 5,
+    "beds": 7,
+    "bathrooms": 4,
+    "max_guests": 14,
+    "amenities": ["Hot tub", "Spa", "Fireplace", "Wifi", "Kitchen", "Mountain view", "Game room", "Fire pit", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 35.7143,
+      "lng": -83.5102,
+      "address": "Chalet Village, Gatlinburg, TN"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 21,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 6,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Ashley Turner",
+      "image": "https://randomuser.me/api/portraits/women/35.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-11-03",
+      "responseRate": 96,
+      "responseTime": "within a few hours",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "34",
+    "section": 5,
+    "house-title": "Grand Strand Villa in North Myrtle",
+    "title_1": "Beachfront Villa with Private Pool",
+    "city": "North Myrtle Beach",
+    "country": "United States",
+    "state": "SC",
+    "price": 375,
+    "rating": 4.88,
+    "house_rating": 4.88,
+    "filter": "Beach",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-19359495/original/251c6359-4f7e-4b93-bac6-01daa801534e.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTQ2NjY4NTg2MTQ5Nzg3NTcyNA==/original/1ff04afe-e3bc-439d-a0c1-d72188b77618.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/633bc9aa-69c6-40fa-8e73-f7b7690b734f.jpg?im_w=720"
+    ],
+    "description": "Family friendly beachfront villa with private pool, elevator access, and stunning ocean views from every room.",
+    "bedrooms": 6,
+    "beds": 8,
+    "bathrooms": 4.5,
+    "max_guests": 16,
+    "amenities": ["Pool", "Elevator", "Wifi", "Kitchen", "Air conditioning", "Beach access", "BBQ grill", "Game room", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 33.8160,
+      "lng": -78.6800,
+      "address": "Shore Drive, North Myrtle Beach, SC"
+    },
+    "availability": {
+      "minimumStay": 7,
+      "maximumStay": 30,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 12,
+      "children": 6,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Gregory Adams",
+      "image": "https://randomuser.me/api/portraits/men/51.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2017-03-25",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "35",
+    "section": 5,
+    "house-title": "Shenandoah Valley Farmhouse",
+    "title_1": "Historic Farmhouse with Mountain Views",
+    "city": "Luray",
+    "country": "United States",
+    "state": "VA",
+    "price": 225,
+    "rating": 4.84,
+    "house_rating": 4.84,
+    "filter": "Nature",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://via.placeholder.com/400x300/D68910/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/F39C12/FFFFFF?text=S",
+      "https://via.placeholder.com/400x300/F7DC6F/FFFFFF?text=S"
+    ],
+    "description": "Near you! Historic farmhouse with wraparound porch, farm animals, and proximity to Luray Caverns.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 2.5,
+    "max_guests": 10,
+    "amenities": ["Wifi", "Kitchen", "Fireplace", "Farm animals", "Mountain view", "Fire pit", "Free parking", "Self check-in"],
+    "location": {
+      "lat": 38.6651,
+      "lng": -78.4597,
+      "address": "Caverns Road, Luray, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Helen Thompson",
+      "image": "https://randomuser.me/api/portraits/women/46.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-04-22",
+      "responseRate": 92,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "36",
+    "section": 6,
+    "house-title": "Center City Penthouse",
+    "title_1": "Modern Penthouse Near Liberty Bell",
+    "city": "Philadelphia",
+    "country": "United States",
+    "state": "PA",
+    "price": 395,
+    "rating": 4.91,
+    "house_rating": 4.91,
+    "filter": "City",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": true,
+    "images": [
+      "https://via.placeholder.com/400x300/6C3483/FFFFFF?text=C",
+      "https://via.placeholder.com/400x300/8E44AD/FFFFFF?text=C",
+      "https://via.placeholder.com/400x300/BB8FCE/FFFFFF?text=C"
+    ],
+    "description": "For sights like Reading Terminal Market! Luxury penthouse with rooftop terrace and walkable to all historic sites.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 3,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Rooftop terrace", "City view", "Gym", "Concierge", "Valet parking", "Self check-in"],
+    "location": {
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "address": "Broad Street, Philadelphia, PA"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 21,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "12:00 PM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 4,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Jonathan Wright",
+      "image": "https://randomuser.me/api/portraits/men/40.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2020-10-17",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English", "German"]
+    }
+  },
+  {
+    "id": "37",
+    "section": 6,
+    "house-title": "Downtown Loft with City Views",
+    "title_1": "Stylish Downtown Loft in Heart of Richmond",
+    "city": "Richmond",
+    "country": "United States", 
+    "state": "VA",
+    "price": 175,
+    "rating": 4.82,
+    "house_rating": 4.82,
+    "filter": "Trending",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1468371423752279916/original/2ab86516-a85a-4757-a564-25c4feef0f0d.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1126118697122417274/original/25edd06b-eb91-4ef8-b242-1ffc4d707fd8.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1389986482975741705/original/12669976-5a84-4a62-8b15-bf9d65e0b4a1.jpeg?im_w=720"
+    ],
+    "description": "Modern downtown loft with stunning city views. Walking distance to restaurants and nightlife.",
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "max_guests": 2,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Gym", "Self check-in", "TV", "Dedicated workspace"],
+    "location": {
+      "lat": 37.5407,
+      "lng": -77.4360,
+      "address": "Main Street, Richmond, VA"
+    },
+    "availability": {
+      "minimumStay": 1,
+      "maximumStay": 30,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 2,
+      "children": 1,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "David Chen",
+      "image": "https://randomuser.me/api/portraits/men/42.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-03-08",
+      "responseRate": 95,
+      "responseTime": "within a few hours",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "38",
+    "section": 6,
+    "house-title": "Elegant Townhouse Near Central Park",
+    "title_1": "Classic NYC Townhouse Steps from Central Park",
+    "city": "New York",
+    "country": "United States",
+    "state": "NY", 
+    "price": 450,
+    "rating": 4.91,
+    "house_rating": 4.91,
+    "filter": "Luxe",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1064859615471017132/original/e88f603a-9ad5-48b3-8dcf-fc621b4dde59.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1305094445506176270/original/dd5d9ffd-58cb-4e9f-8359-829961824c38.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-48111735/original/b44d385c-accf-42af-8b16-27e585511901.jpeg?im_w=720"
+    ],
+    "description": "Luxurious townhouse in prime Manhattan location. Perfect for exploring the city.",
+    "bedrooms": 4,
+    "beds": 4,
+    "bathrooms": 3.5,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Washer", "TV", "Dedicated workspace", "Dishwasher"],
+    "location": {
+      "lat": 40.7128,
+      "lng": -74.0060,
+      "address": "Upper East Side, New York, NY"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Emily Rodriguez",
+      "image": "https://randomuser.me/api/portraits/women/55.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-05-15",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "39",
+    "section": 6,
+    "house-title": "Family Resort Condo with Pool",
+    "title_1": "Spacious Family Condo Near Theme Parks",
+    "city": "Orlando",
+    "country": "United States",
+    "state": "FL",
+    "price": 220,
+    "rating": 4.86,
+    "house_rating": 4.86,
+    "filter": "Amazing pools", 
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1395266309430078875/original/808709ca-add1-4503-b7ef-e7164ec58271.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1475787342280042665/original/5625e365-590e-4e30-9937-e9c8e91f7b5d.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTI5NzgwNzc5NDY0NTMwNTc5Nw%3D%3D/original/7bd99c07-9cc0-43f8-a7da-2d8e65f65d77.jpeg?im_w=720"
+    ],
+    "description": "Perfect family vacation condo with resort amenities. Close to Disney World and Universal Studios.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Washer", "TV", "Gym"],
+    "location": {
+      "lat": 28.5383,
+      "lng": -81.3792,
+      "address": "International Drive, Orlando, FL"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Maria Santos",
+      "image": "https://randomuser.me/api/portraits/women/38.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-08-22",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish", "Portuguese"]
+    }
+  },
+  {
+    "id": "40",
+    "section": 6,
+    "house-title": "Peaceful Mountain Cabin Retreat",
+    "title_1": "Cozy Mountain Cabin in Shenandoah Valley",
+    "city": "Shenandoah",
+    "country": "United States",
+    "state": "VA",
+    "price": 165,
+    "rating": 4.88,
+    "house_rating": 4.88,
+    "filter": "Cabins",
+    "propertyType": "House", 
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Escape to nature in this charming mountain cabin. Perfect for hiking and stargazing.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Indoor fireplace", "BBQ grill", "Heating", "Hot water"],
+    "location": {
+      "lat": 38.7849,
+      "lng": -78.1883,
+      "address": "Skyline Drive, Shenandoah, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Robert Kim",
+      "image": "https://randomuser.me/api/portraits/men/51.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-11-03",
+      "responseRate": 92,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "41",
+    "section": 6,
+    "house-title": "Quaint Historic Home with Garden",
+    "title_1": "Beautiful Historic Home in Philadelphia",
+    "city": "Philadelphia",
+    "country": "United States",
+    "state": "PA",
+    "price": 195,
+    "rating": 4.83,
+    "house_rating": 4.83,
+    "filter": "Top cities",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Historic charm meets modern comfort. Explore Philadelphia's rich history from this central location.",
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Free parking", "Washer", "TV", "Dedicated workspace"],
+    "location": {
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "address": "Rittenhouse Square, Philadelphia, PA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 3,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Jennifer Taylor",
+      "image": "https://randomuser.me/api/portraits/women/47.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-01-18",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "French"]
+    }
+  },
+  {
+    "id": "42",
+    "section": 6,
+    "house-title": "Rustic Lodge Near Great Smoky Mountains",
+    "title_1": "Mountain Lodge Perfect for Nature Lovers",
+    "city": "Gatlinburg",
+    "country": "United States",
+    "state": "TN",
+    "price": 190,
+    "rating": 4.89,
+    "house_rating": 4.89,
+    "filter": "Cabins",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [],
+    "description": "Rustic mountain lodge with stunning views of the Smokies. Ideal for outdoor adventures.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Hot tub", "Indoor fireplace", "BBQ grill", "Heating"],
+    "location": {
+      "lat": 35.7143,
+      "lng": -83.5102,
+      "address": "Mountain View Road, Gatlinburg, TN"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Michael Anderson",
+      "image": "https://randomuser.me/api/portraits/men/33.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-09-12",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "43",
+    "section": 7,
+    "house-title": "Stylish Beachfront Apartment",
+    "title_1": "Modern Beachfront Apartment in Fort Lauderdale",
+    "city": "Fort Lauderdale",
+    "country": "United States",
+    "state": "FL",
+    "price": 275,
+    "rating": 4.84,
+    "house_rating": 4.84,
+    "filter": "Beach",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Sleek beachfront apartment with panoramic ocean views. Steps from the sand and surf.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "max_guests": 4,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Gym", "Beach access", "Self check-in"],
+    "location": {
+      "lat": 26.1224,
+      "lng": -80.1373,
+      "address": "Las Olas Boulevard, Fort Lauderdale, FL"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Lisa Martinez",
+      "image": "https://randomuser.me/api/portraits/women/29.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2022-02-14",
+      "responseRate": 94,
+      "responseTime": "within a few hours",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "44",
+    "section": 7,
+    "house-title": "Tropical Paradise Condo",
+    "title_1": "Luxury Condo in Vibrant Miami",
+    "city": "Miami",
+    "country": "United States",
+    "state": "FL",
+    "price": 320,
+    "rating": 4.87,
+    "house_rating": 4.87,
+    "filter": "Tropical",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Experience Miami's vibrant culture from this luxury condo. Perfect for exploring nightlife and beaches.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "max_guests": 4,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Gym", "Valet parking", "Concierge"],
+    "location": {
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "address": "Brickell Avenue, Miami, FL"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Carlos Hernandez",
+      "image": "https://randomuser.me/api/portraits/men/28.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2020-06-20",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "45",
+    "section": 7,
+    "house-title": "Unique Art Deco Hotel Suite",
+    "title_1": "Iconic Art Deco Suite in South Beach",
+    "city": "Miami Beach",
+    "country": "United States",
+    "state": "FL", 
+    "price": 295,
+    "rating": 4.85,
+    "house_rating": 4.85,
+    "filter": "Unique spaces",
+    "propertyType": "Hotel",
+    "roomType": "Hotel room",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Stay in a piece of history with this beautifully restored Art Deco hotel suite on Ocean Drive.",
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "max_guests": 2,
+    "amenities": ["Wifi", "Air conditioning", "Beach access", "Concierge", "Room service", "Pool", "Gym"],
+    "location": {
+      "lat": 25.7907,
+      "lng": -80.1300,
+      "address": "Ocean Drive, Miami Beach, FL"
+    },
+    "availability": {
+      "minimumStay": 1,
+      "maximumStay": 7,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "12:00 PM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 2,
+      "children": 0,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Isabella Thompson",
+      "image": "https://randomuser.me/api/portraits/women/52.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-11-05",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "French", "Italian"]
+    }
+  },
+  {
+    "id": "46",
+    "section": 7,
+    "house-title": "Vintage Ski Resort Chalet",
+    "title_1": "Charming Chalet at Massanutten Resort",
+    "city": "Massanutten",
+    "country": "United States",
+    "state": "VA",
+    "price": 185,
+    "rating": 4.81,
+    "house_rating": 4.81,
+    "filter": "Ski-in/out",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Cozy chalet perfect for ski weekends and summer adventures. Direct resort access.",
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Hot tub", "Indoor fireplace", "Ski storage", "Heating"],
+    "location": {
+      "lat": 38.4101,
+      "lng": -78.7203,
+      "address": "Resort Drive, Massanutten, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 3,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "James Wilson",
+      "image": "https://randomuser.me/api/portraits/men/46.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-01-09",
+      "responseRate": 89,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "47",
+    "section": 7,
+    "house-title": "Waterfront Cottage on the Outer Banks",
+    "title_1": "Peaceful Waterfront Cottage with Dock",
+    "city": "Outer Banks",
+    "country": "United States",
+    "state": "NC",
+    "price": 240,
+    "rating": 4.90,
+    "house_rating": 4.90,
+    "filter": "Waterfront",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [],
+    "description": "Charming waterfront cottage with private dock. Perfect for fishing and water sports.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Dock", "Beach access", "BBQ grill", "Outdoor shower"],
+    "location": {
+      "lat": 35.5582,
+      "lng": -75.4665,
+      "address": "Sound Side Road, Outer Banks, NC"
+    },
+    "availability": {
+      "minimumStay": 4,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Patricia Davis",
+      "image": "https://randomuser.me/api/portraits/women/41.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-04-27",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "48",
+    "section": 7,
+    "house-title": "Wild West Ranch House",
+    "title_1": "Authentic Ranch Experience in Nashville",
+    "city": "Nashville",
+    "country": "United States",
+    "state": "TN",
+    "price": 210,
+    "rating": 4.86,
+    "house_rating": 4.86,
+    "filter": "Countryside",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Experience country music culture at this authentic ranch house. Close to downtown Nashville.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 3,
+    "max_guests": 10,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "BBQ grill", "Fire pit", "Hot tub", "Washer"],
+    "location": {
+      "lat": 36.1627,
+      "lng": -86.7816,
+      "address": "Music Valley, Nashville, TN"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 5,
+      "infants": 3,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "William Garcia",
+      "image": "https://randomuser.me/api/portraits/men/37.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-07-11",
+      "responseRate": 96,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "49",
+    "section": 7,
+    "house-title": "Xtreme Adventure Base Camp",
+    "title_1": "Adventure Seekers Paradise in Charlotte",
+    "city": "Charlotte",
+    "country": "United States",
+    "state": "NC",
+    "price": 155,
+    "rating": 4.79,
+    "house_rating": 4.79,
+    "filter": "Adventure",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Perfect base for thrill-seekers! Close to Carowinds theme park and outdoor adventures.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Game room", "BBQ grill", "Air conditioning", "Washer"],
+    "location": {
+      "lat": 35.2271,
+      "lng": -80.8431,
+      "address": "South End, Charlotte, NC"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Amanda Clark",
+      "image": "https://randomuser.me/api/portraits/women/34.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-05-16",
+      "responseRate": 91,
+      "responseTime": "within a few hours",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "50",
+    "section": 8,
+    "house-title": "Year-round Family Resort Villa",
+    "title_1": "Spacious Villa Perfect for Disney Vacations",
+    "city": "Kissimmee",
+    "country": "United States",
+    "state": "FL",
+    "price": 190,
+    "rating": 4.88,
+    "house_rating": 4.88,
+    "filter": "Amazing pools",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-609656819065909602/original/e31972d4-3b43-4e6e-9c80-e1109b98941f.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1475787342280042665/original/5625e365-590e-4e30-9937-e9c8e91f7b5d.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1395266309430078875/original/808709ca-add1-4503-b7ef-e7164ec58271.jpeg?im_w=720"
+    ],
+    "description": "Family-friendly villa with resort amenities. Minutes from Disney World and other attractions.",
+    "bedrooms": 5,
+    "beds": 6,
+    "bathrooms": 4,
+    "max_guests": 12,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Game room", "Washer", "BBQ grill"],
+    "location": {
+      "lat": 28.2917,
+      "lng": -81.4076,
+      "address": "Champions Gate, Kissimmee, FL"
+    },
+    "availability": {
+      "minimumStay": 5,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 12,
+      "children": 6,
+      "infants": 3,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Steven Brown",
+      "image": "https://randomuser.me/api/portraits/men/44.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-12-03",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "51",
+    "section": 8,
+    "house-title": "Zen Garden Retreat in Historic District",
+    "title_1": "Peaceful Garden Oasis in San Juan",
+    "city": "San Juan",
+    "country": "United States",
+    "state": "PR",
+    "price": 145,
+    "rating": 4.84,
+    "house_rating": 4.84,
+    "filter": "Tropical",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Historic colonial home with beautiful gardens. Explore Old San Juan's rich culture and history.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1.5,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Garden", "Free parking", "TV", "Washer"],
+    "location": {
+      "lat": 18.4655,
+      "lng": -66.1057,
+      "address": "Old San Juan, San Juan, PR"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Sofia Ramirez",
+      "image": "https://randomuser.me/api/portraits/women/26.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2020-02-19",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "52",
+    "section": 8,
+    "house-title": "Ancestral Cave Dwelling Experience",
+    "title_1": "Unique Cave House Adventure in Luray",
+    "city": "Luray",
+    "country": "United States",
+    "state": "VA",
+    "price": 125,
+    "rating": 4.76,
+    "house_rating": 4.76,
+    "filter": "Caves",
+    "propertyType": "Unique space",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "One-of-a-kind cave dwelling experience. Close to famous Luray Caverns and Shenandoah National Park.",
+    "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": 1,
+    "max_guests": 3,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Heating", "Unique architecture", "Nature views"],
+    "location": {
+      "lat": 38.6651,
+      "lng": -78.4597,
+      "address": "Cave Hill Road, Luray, VA"
+    },
+    "availability": {
+      "minimumStay": 1,
+      "maximumStay": 5,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 3,
+      "children": 1,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Daniel Moore",
+      "image": "https://randomuser.me/api/portraits/men/31.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2022-06-10",
+      "responseRate": 88,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "53",
+    "section": 8,
+    "house-title": "Artistic Loft in Trendy Neighborhood",
+    "title_1": "Creative Loft Space in Arts District",
+    "city": "Virginia Beach",
+    "country": "United States",
+    "state": "VA",
+    "price": 165,
+    "rating": 4.82,
+    "house_rating": 4.82,
+    "filter": "Creative spaces",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Inspiring artistic loft perfect for creative minds. Walking distance to boardwalk and beach.",
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "max_guests": 2,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Beach access", "Art supplies", "Dedicated workspace"],
+    "location": {
+      "lat": 36.8529,
+      "lng": -75.9780,
+      "address": "ViBe Creative District, Virginia Beach, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 14,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 2,
+      "children": 0,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Rachel Green",
+      "image": "https://randomuser.me/api/portraits/women/39.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2020-09-14",
+      "responseRate": 95,
+      "responseTime": "within an hour",
+      "languages": ["English", "French"]
+    }
+  },
+  {
+    "id": "54",
+    "section": 8,
+    "house-title": "Beachside Family Fun House",
+    "title_1": "Perfect Family Beach House in North Myrtle",
+    "city": "North Myrtle Beach",
+    "country": "United States",
+    "state": "SC",
+    "price": 225,
+    "rating": 4.87,
+    "house_rating": 4.87,
+    "filter": "Beach",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/miso/Hosting-599164094020275568/original/a0901ec9-99a2-495d-a157-5b8cf2fdcf66.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/9b73c007-ae59-47b0-8444-7f3ad7207f81.jpg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1119056297521143717/original/4e2ebfd8-09d5-46ea-a921-734a3e1e6ba7.jpeg?im_w=720"
+    ],
+    "description": "Spacious beach house perfect for family reunions. Direct beach access and plenty of space.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 3,
+    "max_guests": 10,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Beach access", "BBQ grill", "Washer"],
+    "location": {
+      "lat": 33.8160,
+      "lng": -78.6800,
+      "address": "Ocean Drive, North Myrtle Beach, SC"
+    },
+    "availability": {
+      "minimumStay": 5,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 5,
+      "infants": 3,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Kevin Johnson",
+      "image": "https://randomuser.me/api/portraits/men/48.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-03-22",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "55",
+    "section": 8,
+    "house-title": "Urban Rooftop Penthouse",
+    "title_1": "Luxury Penthouse with City Skyline Views",
+    "city": "Charlotte",
+    "country": "United States",
+    "state": "NC",
+    "price": 385,
+    "rating": 4.92,
+    "house_rating": 4.92,
+    "filter": "Luxe",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": true,
+    "isGuestFavorite": true,
+    "images": [],
+    "description": "Stunning penthouse with panoramic city views. Modern luxury in the heart of Charlotte.",
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2.5,
+    "max_guests": 6,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Gym", "Concierge", "Rooftop terrace", "Valet parking"],
+    "location": {
+      "lat": 35.2271,
+      "lng": -80.8431,
+      "address": "Uptown, Charlotte, NC"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 3,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Victoria Lewis",
+      "image": "https://randomuser.me/api/portraits/women/43.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2021-11-08",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "German"]
+    }
+  },
+  {
+    "id": "56",
+    "section": 8,
+    "house-title": "Victorian Bed & Breakfast Suite",
+    "title_1": "Elegant Victorian Suite with Breakfast",
+    "city": "Richmond",
+    "country": "United States",
+    "state": "VA",
+    "price": 135,
+    "rating": 4.80,
+    "house_rating": 4.80,
+    "filter": "Bed & breakfasts",
+    "propertyType": "Bed and breakfast",
+    "roomType": "Private room",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Historic Victorian charm with modern amenities. Includes gourmet breakfast and concierge service.",
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "max_guests": 2,
+    "amenities": ["Wifi", "Air conditioning", "Breakfast", "Concierge", "Historic architecture", "Garden"],
+    "location": {
+      "lat": 37.5407,
+      "lng": -77.4360,
+      "address": "Monument Avenue, Richmond, VA"
+    },
+    "availability": {
+      "minimumStay": 1,
+      "maximumStay": 5,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 2,
+      "children": 0,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Margaret White",
+      "image": "https://randomuser.me/api/portraits/women/58.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2017-08-30",
+      "responseRate": 99,
+      "responseTime": "within an hour",
+      "languages": ["English", "French"]
+    }
+  },
+  {
+    "id": "57",
+    "section": 8,
+    "house-title": "Waterpark Resort Family Suite",
+    "title_1": "Fun-Filled Family Suite at Water Resort",
+    "city": "Orlando",
+    "country": "United States",
+    "state": "FL",
+    "price": 205,
+    "rating": 4.85,
+    "house_rating": 4.85,
+    "filter": "Amazing pools",
+    "propertyType": "Hotel",
+    "roomType": "Hotel room",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "All-inclusive waterpark resort suite. Perfect for families with kids of all ages.",
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Pool", "Waterpark", "Wifi", "Kitchen", "Air conditioning", "Kids club", "Restaurant"],
+    "location": {
+      "lat": 28.5383,
+      "lng": -81.3792,
+      "address": "Universal Boulevard, Orlando, FL"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 4,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Andrew Miller",
+      "image": "https://randomuser.me/api/portraits/men/50.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2020-04-12",
+      "responseRate": 93,
+      "responseTime": "within a few hours",
+      "languages": ["English", "Spanish"]
+    }
+  },
+  {
+    "id": "58",
+    "section": 9,
+    "house-title": "Yacht Club Marina Condo",
+    "title_1": "Luxury Marina Condo with Boat Slip",
+    "city": "Fort Lauderdale",
+    "country": "United States",
+    "state": "FL",
+    "price": 350,
+    "rating": 4.89,
+    "house_rating": 4.89,
+    "filter": "Waterfront",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [],
+    "description": "Exclusive yacht club condo with marina access. Perfect for boating enthusiasts.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 2,
+    "max_guests": 4,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Marina access", "Concierge", "Gym", "Spa"],
+    "location": {
+      "lat": 26.1224,
+      "lng": -80.1373,
+      "address": "Intracoastal Waterway, Fort Lauderdale, FL"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Christopher Davis",
+      "image": "https://randomuser.me/api/portraits/men/45.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2019-06-18",
+      "responseRate": 98,
+      "responseTime": "within an hour",
+      "languages": ["English", "Portuguese"]
+    }
+  },
+  {
+    "id": "59",
+    "section": 9,
+    "house-title": "Zen Meditation Retreat House",
+    "title_1": "Peaceful Zen Retreat in the Mountains",
+    "city": "Gatlinburg",
+    "country": "United States",
+    "state": "TN",
+    "price": 175,
+    "rating": 4.91,
+    "house_rating": 4.91,
+    "filter": "Amazing views",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [],
+    "description": "Tranquil mountain retreat designed for meditation and relaxation. Stunning valley views.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1.5,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Meditation space", "Nature views", "Hot tub", "Yoga mats"],
+    "location": {
+      "lat": 35.7143,
+      "lng": -83.5102,
+      "address": "Peaceful Valley Road, Gatlinburg, TN"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Sarah Chen",
+      "image": "https://randomuser.me/api/portraits/women/36.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2018-10-25",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "Chinese"]
+    }
+  },
+  {
+    "id": "60",
+    "section": 9,
+    "house-title": "Adventure Sports Lodge",
+    "title_1": "Extreme Sports Base Camp in Nashville",
+    "city": "Nashville",
+    "country": "United States",
+    "state": "TN",
+    "price": 195,
+    "rating": 4.83,
+    "house_rating": 4.83,
+    "filter": "Adventure",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Perfect lodge for adventure seekers. Equipment storage and close to outdoor activities.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Free parking", "Equipment storage", "BBQ grill", "Fire pit", "Washer"],
+    "location": {
+      "lat": 36.1627,
+      "lng": -86.7816,
+      "address": "Adventure Valley, Nashville, TN"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 10,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 4,
+      "infants": 2,
+      "pets": 2,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Ryan Thompson",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2021-07-20",
+      "responseRate": 89,
+      "responseTime": "within a day",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "61",
+    "section": 9,
+    "house-title": "Antique Collector's Dream Home",
+    "title_1": "Historic Antique-Filled Home in Philadelphia",
+    "city": "Philadelphia",
+    "country": "United States",
+    "state": "PA",
+    "price": 215,
+    "rating": 4.86,
+    "house_rating": 4.86,
+    "filter": "Historic homes",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Step back in time in this beautifully preserved antique-filled home. Rich Philadelphia history.",
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "max_guests": 6,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Historic furnishings", "Library", "Garden", "Free parking"],
+    "location": {
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "address": "Society Hill, Philadelphia, PA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 6,
+      "children": 3,
+      "infants": 2,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Eleanor Adams",
+      "image": "https://randomuser.me/api/portraits/women/61.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2017-12-14",
+      "responseRate": 97,
+      "responseTime": "within an hour",
+      "languages": ["English", "Italian"]
+    }
+  },
+  {
+    "id": "62",
+    "section": 9,
+    "house-title": "Beachfront Paradise with Private Pool",
+    "title_1": "Ultimate Beachfront Paradise in Ocean City",
+    "city": "Ocean City",
+    "country": "United States",
+    "state": "MD",
+    "price": 295,
+    "rating": 4.93,
+    "house_rating": 4.93,
+    "filter": "Beachfront",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [],
+    "description": "Luxury beachfront home with private pool and direct beach access. The ultimate beach vacation.",
+    "bedrooms": 4,
+    "beds": 5,
+    "bathrooms": 3.5,
+    "max_guests": 10,
+    "amenities": ["Pool", "Wifi", "Kitchen", "Air conditioning", "Free parking", "Beach access", "Hot tub", "BBQ grill", "Outdoor shower"],
+    "location": {
+      "lat": 38.3365,
+      "lng": -75.0849,
+      "address": "Oceanfront, Ocean City, MD"
+    },
+    "availability": {
+      "minimumStay": 5,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 10,
+      "children": 6,
+      "infants": 3,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Robert Johnson",
+      "image": "https://randomuser.me/api/portraits/men/54.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2016-04-09",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "63",
+    "section": 9,
+    "house-title": "Zen Buddhist Temple Guesthouse",
+    "title_1": "Authentic Temple Experience in Shenandoah",
+    "city": "Shenandoah",
+    "country": "United States",
+    "state": "VA",
+    "price": 110,
+    "rating": 4.88,
+    "house_rating": 4.88,
+    "filter": "Unique spaces",
+    "propertyType": "Guesthouse",
+    "roomType": "Private room",
+    "is_new": true,
+    "isGuestFavorite": false,
+    "images": [],
+    "description": "Unique opportunity to stay in a working Buddhist temple. Meditation sessions and vegetarian meals included.",
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "max_guests": 2,
+    "amenities": ["Wifi", "Meditation hall", "Vegetarian meals", "Temple access", "Nature walks", "Library"],
+    "location": {
+      "lat": 38.7849,
+      "lng": -78.1883,
+      "address": "Mountain Temple Road, Shenandoah, VA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 7,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "10:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 2,
+      "children": 0,
+      "infants": 0,
+      "pets": 0,
+      "serviceAnimals": false
+    },
+    "host": {
+      "name": "Master Chen",
+      "image": "https://randomuser.me/api/portraits/men/60.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2022-01-15",
+      "responseRate": 95,
+      "responseTime": "within a day",
+      "languages": ["English", "Chinese", "Japanese"]
+    }
+  },
+  {
+    "id": "64",
+    "section": 9,
+    "house-title": "Modern Philly Rental with City Views",
+    "title_1": "Entire rental unit in Philadelphia, Pennsylvania",
+    "city": "Philadelphia",
+    "country": "United States",
+    "state": "PA",
+    "price": 165,
+    "rating": 4.82,
+    "house_rating": 4.82,
+    "filter": "City",
+    "propertyType": "Apartment",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": false,
+    "images": [
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTM3Njk2Nzk3ODE4OTI2NDU5NA==/original/ee2a69b3-3313-4367-b785-be77d5f3bae8.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1181036409654913623/original/a02775e3-7ed3-4992-b20e-3e95294c7267.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1278343985242963226/original/3c0554c1-fa08-43a0-bcd5-1e8154454e95.jpeg?im_w=720"
+    ],
+    "description": "Contemporary rental unit in historic Philadelphia with modern amenities and easy access to all major attractions.",
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1.5,
+    "max_guests": 4,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Self check-in", "TV", "Washer", "Free street parking"],
+    "location": {
+      "lat": 39.9526,
+      "lng": -75.1652,
+      "address": "Center City, Philadelphia, PA"
+    },
+    "availability": {
+      "minimumStay": 2,
+      "maximumStay": 28,
+      "checkInTime": "3:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": true
+    },
+    "guestCapacity": {
+      "adults": 4,
+      "children": 2,
+      "infants": 1,
+      "pets": 0,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Marcus Thompson",
+      "image": "https://randomuser.me/api/portraits/men/45.jpg",
+      "isSuperhost": false,
+      "joinedDate": "2023-03-10",
+      "responseRate": 88,
+      "responseTime": "within an hour",
+      "languages": ["English"]
+    }
+  },
+  {
+    "id": "65",
+    "section": 9,
+    "house-title": "Historic Philly Home Near Liberty Bell",
+    "title_1": "Entire home in Philadelphia, Pennsylvania",
+    "city": "Philadelphia",
+    "country": "United States",
+    "state": "PA",
+    "price": 225,
+    "rating": 4.91,
+    "house_rating": 4.91,
+    "filter": "City",
+    "propertyType": "House",
+    "roomType": "Entire home/apt",
+    "is_new": false,
+    "isGuestFavorite": true,
+    "images": [
+      "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1181036409654913623/original/a02775e3-7ed3-4992-b20e-3e95294c7267.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-1278250448194646025/original/7487b106-28e0-464a-b252-fca54db1625e.jpeg?im_w=720",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MTMxMzI5MDkzNTcxNTc3MzAwNA%3D%3D/original/c8f36edf-a504-49db-8f74-6aa8d7760b36.jpeg?im_w=720"
+    ],
+    "description": "Beautiful historic home in Philadelphia's historic district, walking distance to Independence Hall and Liberty Bell.",
+    "bedrooms": 3,
+    "beds": 4,
+    "bathrooms": 2,
+    "max_guests": 8,
+    "amenities": ["Wifi", "Kitchen", "Air conditioning", "Free parking", "Self check-in", "TV", "Washer", "Historic charm"],
+    "location": {
+      "lat": 39.9495,
+      "lng": -75.1503,
+      "address": "Old City, Philadelphia, PA"
+    },
+    "availability": {
+      "minimumStay": 3,
+      "maximumStay": 14,
+      "checkInTime": "4:00 PM",
+      "checkOutTime": "11:00 AM",
+      "instantBook": false
+    },
+    "guestCapacity": {
+      "adults": 8,
+      "children": 3,
+      "infants": 2,
+      "pets": 1,
+      "serviceAnimals": true
+    },
+    "host": {
+      "name": "Jennifer Adams",
+      "image": "https://randomuser.me/api/portraits/women/38.jpg",
+      "isSuperhost": true,
+      "joinedDate": "2021-06-22",
+      "responseRate": 100,
+      "responseTime": "within an hour",
+      "languages": ["English", "Spanish"]
+    }
+  }
+]
